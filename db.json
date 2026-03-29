@@ -1,0 +1,97 @@
+{
+  "years": [
+    {
+      "id": "1",
+      "dsc": "2024"
+    },
+    {
+      "id": "2",
+      "dsc": "2025"
+    }
+  ],
+  "months": [
+    {
+      "id": "1",
+      "dsc": "January",
+      "yearId": 1,
+      "order": 1
+    },
+    {
+      "id": "2",
+      "dsc": "February",
+      "yearId": 1,
+      "order": 2
+    },
+    {
+      "id": "3",
+      "dsc": "March",
+      "yearId": 1,
+      "order": 3
+    },
+    {
+      "id": "4",
+      "dsc": "January",
+      "yearId": 2,
+      "order": 1
+    },
+    {
+      "id": "5",
+      "dsc": "February",
+      "yearId": 2,
+      "order": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "dsc": "Food",
+      "color": "#FF6384"
+    },
+    {
+      "id": "2",
+      "dsc": "Transport",
+      "color": "#36A2EB"
+    },
+    {
+      "id": "4",
+      "dsc": "Bills",
+      "color": "#4BC0C0"
+    },
+    {
+      "id": "5",
+      "dsc": "Entertainment",
+      "color": "#9966FF"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "1",
+      "dsc": "Lunch",
+      "amount": 15.5,
+      "categoryId": 1,
+      "monthId": 1
+    },
+    {
+      "id": "2",
+      "dsc": "Bus ticket",
+      "amount": 3,
+      "categoryId": 2,
+      "monthId": 1
+    },
+    {
+      "id": "3",
+      "dsc": "T-shirt",
+      "amount": 25,
+      "categoryId": 3,
+      "monthId": 2
+    },
+    {
+      "id": "4",
+      "dsc": "Electricity",
+      "amount": 60,
+      "categoryId": 4,
+      "monthId": 2
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

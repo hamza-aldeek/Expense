@@ -1,0 +1,5 @@
+<app-list-item [items]="categories()"
+ [title]="'Categories'"
+ (onAdd)="onAdd()"
+ (onDelete)="onDelete($event)"
+  ></app-list-item>

@@ -1,0 +1,49 @@
+<div class="home">
+
+    <div class="home-header">
+      <h1 class="home-title">Expenses</h1>
+      <select class="month-select" (change)="onMonthChange($event)">
+        @for(item of months() ; track item.id ) {
+            <option   [value]="item.id" >{{service.getMonthLabel(item , years())}}</option>
+        }
+      </select>
+    </div>
+  
+    <div class="summary-card">
+      <span class="summary-label">Total spent</span>
+      <span class="summary-amount">JD {{total()}}</span>
+    </div>
+  
+    <div class="expense-list">
+  
+        @for(item of expenses(); track item.id){
+            <div class="expense-item">
+                <div class="category-dot"
+                [style.background]="service.getCategoryColor(item.categoryId, categories())" ></div>
+                <div class="expense-info">
+                  <span class="expense-dsc">{{item.dsc}}
+                    
+                  </span>
+                  <span class="expense-category">{{service.getCategoryLabel(item.categoryId , categories())}}</span>
+                </div>
+                <span class="expense-amount">JD {{item.amount}}</span>
+                <button (click)="Delete(item.id)" class="delete-btn">✕</button>
+              </div>
+        }
+   
+  
+       
+  
+    </div>
+    @if (expenses().length <= 0){
+        <div class="empty-state">
+            <div class="empty-icon">💸</div>
+            <p class="empty-text">No expenses this month</p>
+            <p class="empty-sub">Tap the button below to add one</p>
+          </div>
+    }
+    
+  
+    <button class="add-btn">+ Add Expense</button>
+  
+  </div>

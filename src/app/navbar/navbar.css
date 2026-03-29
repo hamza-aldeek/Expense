@@ -1,0 +1,50 @@
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 65px;
+    background: #ffffff;
+    border-top: 1px solid #e8e8e8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+  }
+  
+  .bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    text-decoration: none;
+    color: #aaa;
+    flex: 1;
+    padding: 8px 0;
+    transition: all 0.2s ease;
+  }
+  
+  .bottom-nav a .icon {
+    font-size: 20px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+  }
+  
+  .bottom-nav a .label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+  }
+  
+  .bottom-nav a.active {
+    color: #6c63ff;
+  }
+  
+  .bottom-nav a.active .icon {
+    transform: translateY(-2px);
+  }
+  
+  .bottom-nav a.active .label {
+    font-weight: 700;
+  }
